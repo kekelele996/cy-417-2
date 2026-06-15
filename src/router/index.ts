@@ -4,6 +4,7 @@ import TripDetail from '../pages/TripDetail.vue';
 import Spots from '../pages/Spots.vue';
 import Planner from '../pages/Planner.vue';
 import Share from '../pages/Share.vue';
+import Favorites from '../pages/Favorites.vue';
 import { installGuards } from './guards';
 
 const router = createRouter({
@@ -13,6 +14,7 @@ const router = createRouter({
     { path: '/trips', component: Trips },
     { path: '/trip/:id', component: TripDetail },
     { path: '/spots', component: Spots },
+    { path: '/favorites', component: Favorites },
     { path: '/planner/:tripId/:dayIndex', component: Planner },
     { path: '/share', component: Share },
   ],

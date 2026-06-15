@@ -4,6 +4,7 @@ export const messages = {
   spotAdded: '景点已加入当天行程',
   emptyTrips: '还没有旅行计划，先创建一次出发。',
   emptySpots: '没有符合条件的景点。',
+  emptyFavorites: '还没有收藏景点，去景点探索页面收藏心仪的目的地吧。',
   budgetExceeded: '预算可能超支，请调整景点或交通方式',
   storageRecovered: '本地数据已恢复',
 };

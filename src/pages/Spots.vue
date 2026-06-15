@@ -7,7 +7,7 @@
     </div>
     <EmptyState v-if="!spotStore.filteredSpots.length" title="没有景点" :description="messages.emptySpots" />
     <section class="grid">
-      <SpotCard v-for="spot in spotStore.filteredSpots" :key="spot.id" :spot="spot" @favorite="spotStore.toggleFavorite" @add="addSpot" />
+      <SpotCard v-for="spot in spotStore.filteredSpots" :key="spot.id" :spot="spot" :is-fav="spotStore.isFavorite(spot.id)" @favorite="spotStore.toggleFavorite" @add="addSpot" />
     </section>
   </main>
 </template>
